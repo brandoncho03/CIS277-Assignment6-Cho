@@ -1,0 +1,10 @@
+tree_explorer
+campus_search
+room_directory
+student_tests
+*.exe
+*.o
+*.obj
+build/
+.vs/
+__pycache__/
